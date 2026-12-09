@@ -12,8 +12,9 @@ Não minera nada e não usa chave de API: só lê preços públicos do
 
 ## Telas
 
-Todas as imagens abaixo são **640×480**, geradas pelo próprio app rodando no
-aparelho (`Ports → Capturas`), sem emulador nem mockup.
+Todas as imagens abaixo são **640×480**, geradas pelo próprio app (mesmo
+código que desenha no `/dev/fb0`), com os dados reais do aparelho — sem mockup
+e sem emulador.
 
 ![Tema clássico](docs/screenshots/01_classico.png)
 
