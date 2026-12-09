@@ -1,0 +1,5 @@
+# Alertas de preco - formato: id|acima_de|abaixo_de (valores em BRL)
+# Deixe em branco o limite que nao quiser usar. Edite no PC.
+bitcoin|350000|300000
+ethereum|10000|8000
+solana||50

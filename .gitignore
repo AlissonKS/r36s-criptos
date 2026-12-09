@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Arquivos gerados em execucao (nao versionar)
+ports/criptos/dados.json
+ports/criptos/grafico.json
+ports/criptos/historico.csv
+ports/criptos/ultimo.json
+ports/criptos/log.txt
+ports/criptos/log.txt.old
+ports/criptos/tela_debug.txt
+ports/criptos/entrada_debug.txt
+ports/criptos/erro_tela.txt
+ports/criptos/gptokeyb.log
+ports/criptos/es_settings.cfg.cripto-bak
+ports/criptos/.detalhe
+
+# Credenciais (nunca versionar)
+.env
+ports/criptos/chave.txt
+ports/criptos/*.key
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

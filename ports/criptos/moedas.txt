@@ -1,0 +1,14 @@
+# Moedas acompanhadas - formato: id_do_coingecko|SIMBOLO|Nome
+# Edite este arquivo no PC para trocar a lista (uma linha por moeda)
+bitcoin|BTC|Bitcoin
+ethereum|ETH|Ethereum
+tether|USDT|Tether
+binancecoin|BNB|BNB
+solana|SOL|Solana
+ripple|XRP|XRP
+usd-coin|USDC|USD Coin
+dogecoin|DOGE|Dogecoin
+cardano|ADA|Cardano
+tron|TRX|Tron
+chainlink|LINK|Chainlink
+litecoin|LTC|Litecoin

@@ -1,0 +1,5 @@
+# O launcher e os modulos rodam em Linux: SEMPRE LF, mesmo com clone no Windows.
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.png binary
