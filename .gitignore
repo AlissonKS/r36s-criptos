@@ -16,6 +16,10 @@ ports/criptos/gptokeyb.log
 ports/criptos/es_settings.cfg.cripto-bak
 ports/criptos/.detalhe
 
+# Saida do port de captura (as imagens boas ficam em docs/screenshots)
+ports/capturas/prints/
+ports/capturas/log.txt
+
 # Credenciais (nunca versionar)
 .env
 ports/criptos/chave.txt

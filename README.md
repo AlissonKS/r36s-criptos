@@ -10,6 +10,22 @@ grande e cache offline.
 Não minera nada e não usa chave de API: só lê preços públicos do
 [CoinGecko](https://www.coingecko.com/).
 
+## Telas
+
+Todas as imagens abaixo são **640×480**, geradas pelo próprio app rodando no
+aparelho (`Ports → Capturas`), sem emulador nem mockup.
+
+![Tema clássico](docs/screenshots/01_classico.png)
+
+| tema | tema |
+|---|---|
+| `classico`<br><img src="docs/screenshots/01_classico.png" width="300"> | `verde`<br><img src="docs/screenshots/02_verde.png" width="300"> |
+| `azul`<br><img src="docs/screenshots/03_azul.png" width="300"> | `vermelho`<br><img src="docs/screenshots/04_vermelho.png" width="300"> |
+| `branco`<br><img src="docs/screenshots/05_branco.png" width="300"> | `preco`<br><img src="docs/screenshots/06_preco.png" width="300"> |
+| `ticker`<br><img src="docs/screenshots/07_ticker.png" width="300"> | `painel`<br><img src="docs/screenshots/08_painel.png" width="300"> |
+| `duplo`<br><img src="docs/screenshots/09_duplo.png" width="300"> | `terminal`<br><img src="docs/screenshots/10_terminal.png" width="300"> |
+| `relogio`<br><img src="docs/screenshots/11_relogio.png" width="300"> | |
+
 ## Requisitos
 
 - R36S com **dArkOSRE** (testado em R36S-V12, kernel 4.4.189)
@@ -159,6 +175,13 @@ Portar para outro aparelho exige mexer em dois pontos: a lista de nomes em
 
 Para desinstalar, apague `/roms/ports/Criptos.sh` e `/roms/ports/criptos/`.
 
+Opcional — o port de captura de telas (veja [Capturas](#capturas)):
+
+```
+ports/Capturas.sh   ->  /roms/ports/Capturas.sh
+ports/capturas/     ->  /roms/ports/capturas/
+```
+
 ## Controles
 
 | botão | ação |
@@ -181,6 +204,10 @@ ficar ligado como relógio/painel.
 `preco` (só o preço), `ticker` (estilo letreiro), `painel` (dashboard),
 `duplo` (preço + gráfico), `terminal` (verde fosforado) e `relogio`
 (relógio enorme com segundos correndo e preços abaixo).
+
+Veja como cada um fica na [galeria de telas](#telas) no topo do README. Para
+gerar as imagens de novo no seu aparelho, rode **Ports → Capturas** (veja
+[Capturas](#capturas)).
 
 ## config.txt
 
@@ -221,6 +248,21 @@ usado em qualquer console sem `/dev/fb0`.
 > velas de 7 dias). A lista de `moedas.txt`, os `alertas.txt` e o
 > `historico.csv` valem para o **modo texto**. Multi-moeda na tela gráfica
 > ainda não está implementado.
+
+## Capturas
+
+As imagens da [galeria](#telas) foram geradas no aparelho por um port auxiliar
+que vem junto com o projeto: **Ports → Capturas**. Ele desenha cada tema com o
+mesmo código do app e salva um PNG por tema.
+
+- Resultado: `/roms/ports/capturas/prints/` (no PC: `F:\ports\capturas\prints\`)
+- Log: `/roms/ports/capturas/log.txt`
+- Leva uns **5 segundos**; a tela mostra o progresso e volta ao menu sozinha.
+- Não precisa de internet: usa o `dados.json` que o Criptos já gravou. Se não
+  houver dados, usa uma série de exemplo (preço de mentira, só para ilustrar).
+
+O port fica em `ports/Capturas.sh` + `ports/capturas/captura.py` e depende do
+Criptos instalado em `/roms/ports/criptos/`.
 
 ## Limitações conhecidas
 
