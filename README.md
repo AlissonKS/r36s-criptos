@@ -1,6 +1,8 @@
 # Criptos — painel de cotações para R36S
 
-![Criptos](docs/cover.png)
+<p align="center">
+  <img src="docs/r36s-foto.jpg" width="380" alt="R36S rodando o Criptos, tema painel">
+</p>
 
 Port para **R36S / dArkOSRE** que transforma o console num painel de preços de
 cripto: desenha direto no framebuffer (`/dev/fb0`), sem X, sem EmulationStation
@@ -12,11 +14,11 @@ Não minera nada e não usa chave de API: só lê preços públicos do
 
 ## Telas
 
-Todas as imagens abaixo são **640×480**, geradas pelo próprio app (mesmo
-código que desenha no `/dev/fb0`), com os dados reais do aparelho — sem mockup
-e sem emulador.
+A foto acima é um **R36S-V12 rodando o tema `painel`**, sem nada ligado no PC.
 
-![Tema clássico](docs/screenshots/01_classico.png)
+As imagens abaixo são **640×480**, geradas pelo próprio app (mesmo código que
+desenha no `/dev/fb0`), com os dados reais do aparelho — sem mockup e sem
+emulador.
 
 | tema | tema |
 |---|---|
